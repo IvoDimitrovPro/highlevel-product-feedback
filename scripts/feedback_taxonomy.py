@@ -23,7 +23,8 @@ AREA_TO_PREFIXES = {
     "Calendars & Events": (),
     "Media & Recordings": ("MEDIA-",),
     "Invoices & Documents": ("INVOICE-",),
-    "Tasks & Helpdesk": ("TASK-",),
+    "Tasks & Helpdesk": ("TASK-", "PM-"),
+    "Project Management": ("PM-",),
 }
 
 CROSS_AREA_IDS = {
@@ -84,6 +85,7 @@ VIEW_NAMES = {
     "Media & Recordings": "Media & Recordings",
     "Invoices & Documents": "Invoices & Documents",
     "Tasks & Helpdesk": "Tasks & Helpdesk",
+    "Project Management": "Project Management",
 }
 
 def areas_for(issue_id: str) -> list[str]:

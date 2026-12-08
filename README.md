@@ -1,3 +1,9 @@
+## Dec 8 - Project Management for AI agents and Ask AI accountability
+
+- [Project Management agent operability contract and 12 acceptance scenarios](references/project-management-agent-operability-2026-12-08.md) - verified REST/MCP baseline and four independent requests.
+- [Ask AI Town Hall feedback](sources/ask-ai-townhall-2026-12-08.md) - free-session equivalent cost, in-session metering and permission-based troubleshooting.
+- [Project Management issues](https://github.com/IvoDimitrovPro/highlevel-product-feedback/issues?q=is%3Aissue+label%3A%22Area%3A+Project+Management%22)
+
 ## OfferFlow × External Tracking — Shivangi follow-up (2026-11-21)
 
 - **[Complete OfferFlow functional brief for Shivangi](references/offerflow-personalized-tracking-brief-for-shivangi-2026-11-21.md)** — consented user journeys, first-party events, visitor behavior segments, server-authoritative personalized offers/timers, AI Studio/Workflow integration, 9 acceptance demonstrations.
@@ -80,6 +86,7 @@ The stable ID, URL, evidence, and HighLevel reply live on that one issue.
 - [Media & Recordings](https://github.com/users/IvoDimitrovPro/projects/1/views/24)
 - [Invoices & Documents](https://github.com/users/IvoDimitrovPro/projects/1/views/25)
 - [Tasks & Helpdesk](https://github.com/users/IvoDimitrovPro/projects/1/views/26)
+- [Project Management](https://github.com/users/IvoDimitrovPro/projects/1/views/28)
 
 The Project is linked to this repository. It tracks Status, Product, Feedback type, Impact, Source, HighLevel response, Date reported, and Last verified. GitHub reserves the exact custom field name `Type`, so the board calls it `Feedback type`; Issues also carry the requested `Type: ...` labels.
 
